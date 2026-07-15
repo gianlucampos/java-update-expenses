@@ -1,0 +1,50 @@
+plugins {
+    id 'java'
+    id 'com.github.johnrengelman.shadow' version '8.1.1'
+}
+
+group = "com.github.gianlucampos"
+version = "1.0-SNAPSHOT"
+description = 'java-update-expenses'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // CSV
+    implementation("org.apache.commons:commons-csv:1.14.1")
+
+    // Sheets API
+    implementation 'com.google.apis:google-api-services-sheets:v4-rev20230227-2.0.0'
+    implementation 'com.google.api-client:google-api-client:2.0.0'
+    // Credenciais Service Account
+    implementation 'com.google.auth:google-auth-library-oauth2-http:1.24.0'
+
+    // Lombook
+    compileOnly("org.projectlombok:lombok:1.18.42")
+    annotationProcessor("org.projectlombok:lombok:1.18.42")
+    implementation("org.slf4j:slf4j-api:2.0.17")
+    implementation("org.slf4j:slf4j-simple:2.0.17")
+}
+
+shadowJar {
+    archiveFileName = 'app-fat.jar'
+    mergeServiceFiles()
+
+    manifest {
+        attributes(
+                'Main-Class': 'com.github.gianlucampos.Main'
+        )
+    }
+}
+
+tasks.build {
+    dependsOn shadowJar
+}
