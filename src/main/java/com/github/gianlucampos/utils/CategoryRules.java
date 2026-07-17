@@ -24,7 +24,12 @@ public class CategoryRules {
             "papelaria",
             "material",
             "Americanas",
-            "Sulpar"
+            "Sulpar",
+            "Lojamotorolabr",
+            "Atacado",
+            "Clip",
+            "Authentical",
+            "Ferragem"
         ));
 
         RULES.put(Category.DROGARIA, List.of(
@@ -32,7 +37,8 @@ public class CategoryRules {
             "farmacia",
             "drogaria",
             "farma",
-            "vitamina"
+            "vitamina",
+            "Raia"
         ));
 
         RULES.put(Category.SAUDE, List.of(
@@ -49,7 +55,8 @@ public class CategoryRules {
             "claro",
             "Gas Marrinhas",
             "Hbo",
-            "Instalação"
+            "Instalação",
+            "Osirnet"
         ));
 
         RULES.put(Category.SUPERMERCADOS, List.of(
@@ -73,7 +80,8 @@ public class CategoryRules {
             "Matheusaviladasil",
             "Ermino Alves Fonseca",
             "Acimar Hammes",
-            "Cachoeirense"
+            "Cachoeirense",
+            "Peruzzo"
         ));
 
         RULES.put(Category.RESTAURANTES, List.of(
@@ -94,7 +102,10 @@ public class CategoryRules {
             "Santa Hora",
             "Dom Bom",
             "Ifd",
-            "Aldrighi"
+            "Aldrighi",
+            "Yoshake",
+            "Cafe",
+            "Boteco"
         ));
 
         RULES.put(Category.TRANSPORTE, List.of(
