@@ -1,7 +1,6 @@
 package com.github.gianlucampos.models;
 
 import com.github.gianlucampos.utils.CategoryMapper;
-import lombok.Builder;
 import lombok.Data;
 
 @Data

@@ -42,3 +42,9 @@ bin/
 ### Mac OS ###
 .DS_Store
 /.idea/.gitignore
+/Nubank_2026-05-17.csv
+/Nubank_2026-04-17.csv
+/Nubank_2026-06-17.csv
+/Nubank_2026-07-17.csv
+/.idea/git_toolbox_prj.xml
+/.env
